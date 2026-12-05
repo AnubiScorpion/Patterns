@@ -32,6 +32,7 @@ out/
 
 ### Package Files ###
 *.jar
+!artifacts/app-replan-delivery.jar
 *.war
 *.nar
 *.ear
